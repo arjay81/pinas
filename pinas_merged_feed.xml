@@ -1,2 +1,301 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv />
+<tv><channel id="410426">
+    <display-name lang="Hong Kong">GMA Pinoy TV</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16" />
+  </channel>
+  <programme channel="410426" start="20261222013000 -0400" stop="20261222022000 -0400">
+    <title lang="zh">Tiktoclock: Happy Hour Na</title>
+    <desc>A game-variety show showcasing talents of Filipinos in singing, dancing and many more.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222022000 -0400" stop="20261222025000 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222025000 -0400" stop="20261222032000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222032000 -0400" stop="20261222040000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222040000 -0400" stop="20261222044000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222044000 -0400" stop="20261222051500 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222051500 -0400" stop="20261222054500 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222054500 -0400" stop="20261222061500 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222061500 -0400" stop="20261222075000 -0400">
+    <title lang="zh">24 Oras</title>
+    <desc>Gives an up-to-the minute news here and around the world.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222075000 -0400" stop="20261222083000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222083000 -0400" stop="20261222091000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222091000 -0400" stop="20261222094000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222094000 -0400" stop="20261222102000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222102000 -0400" stop="20261222110000 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222110000 -0400" stop="20261222113500 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222113500 -0400" stop="20261222121000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222121000 -0400" stop="20261222125000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222125000 -0400" stop="20261222133000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222133000 -0400" stop="20261222153000 -0400">
+    <title lang="zh">It's Showtime</title>
+    <desc>'It's Showtime' is a hit variety program that thrives on spontaneity and animated conversations.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222153000 -0400" stop="20261222160000 -0400">
+    <title lang="zh">Usap</title>
+    <desc>Is a non-traditional 30-minute news and information show anchored on verification journalism. It will track, test and resolve trending claims, whispers and viral posts. It will investigate what's true, false or unclear and updates as facts develop.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222160000 -0400" stop="20261222164500 -0400">
+    <title lang="zh">Saksi</title>
+    <desc>Brings up-to-the-minute news, relentlessly delivering breaking stories and covering live reports.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222164500 -0400" stop="20261222171500 -0400">
+    <title lang="zh">The 700 Club Asia</title>
+    <desc>The 700 Club Asia is the flagship program of CBN Asia, designed to bring stories of transformation, hope, and God's love to Filipinos worldwide.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222171500 -0400" stop="20261222181000 -0400">
+    <title lang="zh">Pepito Manaloto, Tuloy Ang Kuwento</title>
+    <desc>The continuing comedic chronicle of the life of Pepito Manaloto, a lucky multimillion lotto winner, his family, and the merry mix of neighbors and colleagues.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222181000 -0400" stop="20261222190000 -0400">
+    <title lang="zh">Bblgang</title>
+    <desc>A refreshing, exciting and funny show with an assortment of gags, spoofs, and comic performances.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222190000 -0400" stop="20261222193000 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222193000 -0400" stop="20261222200000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222200000 -0400" stop="20261222203000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222203000 -0400" stop="20261222230000 -0400">
+    <title lang="zh">Unang Hirit</title>
+    <desc>A news magazine show that offers humor and information from  hard news to special interests segments on travel, health, housekeeping and entertainment.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261222230000 -0400" stop="20261223000000 -0400">
+    <title lang="zh">It's Showtime</title>
+    <desc>'It's Showtime' is a hit variety program that thrives on spontaneity and animated conversations.</desc>
+    <date>2026-12-22</date>
+  </programme>
+  <programme channel="410426" start="20261223013000 -0400" stop="20261223022000 -0400">
+    <title lang="zh">Tiktoclock: Happy Hour Na</title>
+    <desc>A game-variety show showcasing talents of Filipinos in singing, dancing and many more.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223022000 -0400" stop="20261223025000 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223025000 -0400" stop="20261223032000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223032000 -0400" stop="20261223040000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223040000 -0400" stop="20261223044000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223044000 -0400" stop="20261223051500 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223051500 -0400" stop="20261223054500 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223054500 -0400" stop="20261223061500 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223061500 -0400" stop="20261223075000 -0400">
+    <title lang="zh">24 Oras</title>
+    <desc>Gives an up-to-the minute news here and around the world.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223075000 -0400" stop="20261223083000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223083000 -0400" stop="20261223091000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223091000 -0400" stop="20261223094000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223094000 -0400" stop="20261223102000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223102000 -0400" stop="20261223110000 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223110000 -0400" stop="20261223113500 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223113500 -0400" stop="20261223121000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223121000 -0400" stop="20261223125000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223125000 -0400" stop="20261223133000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223133000 -0400" stop="20261223153000 -0400">
+    <title lang="zh">It's Showtime</title>
+    <desc>'It's Showtime' is a hit variety program that thrives on spontaneity and animated conversations.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223153000 -0400" stop="20261223160000 -0400">
+    <title lang="zh">Usap</title>
+    <desc>Is a non-traditional 30-minute news and information show anchored on verification journalism. It will track, test and resolve trending claims, whispers and viral posts. It will investigate what's true, false or unclear and updates as facts develop.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223160000 -0400" stop="20261223164500 -0400">
+    <title lang="zh">Saksi</title>
+    <desc>Brings up-to-the-minute news, relentlessly delivering breaking stories and covering live reports.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223164500 -0400" stop="20261223171500 -0400">
+    <title lang="zh">The 700 Club Asia</title>
+    <desc>The 700 Club Asia is the flagship program of CBN Asia, designed to bring stories of transformation, hope, and God's love to Filipinos worldwide.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223171500 -0400" stop="20261223174500 -0400">
+    <title lang="zh">I</title>
+    <desc>A documentary on the different issues in society hosted by a set of trusted broadcast journalists in the country</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223174500 -0400" stop="20261223183000 -0400">
+    <title lang="zh">Tadhana</title>
+    <desc>An Overseas Filipino Workers themed weekly anthology that will dramatize the colorful, romantic, heroic, and inspiring stories of OFWs.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223183000 -0400" stop="20261223190000 -0400">
+    <title lang="zh">Regal Studio Presents</title>
+    <desc>A collection of weekly specials which feature timely, feel-good stories.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223190000 -0400" stop="20261223193000 -0400">
+    <title lang="zh">Maria Clara At Ibarra</title>
+    <desc>Klay, a Gen Z nursing student, is transported into Jose Rizal's novels after reading Noli Me Tangere. There, she meets Maria Clara, Crisostomo Ibarra, and other characters.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223193000 -0400" stop="20261223200000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223200000 -0400" stop="20261223203000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223203000 -0400" stop="20261223230000 -0400">
+    <title lang="zh">Unang Hirit</title>
+    <desc>A news magazine show that offers humor and information from  hard news to special interests segments on travel, health, housekeeping and entertainment.</desc>
+    <date>2026-12-23</date>
+  </programme>
+  <programme channel="410426" start="20261223230000 -0400" stop="20261224000000 -0400">
+    <title lang="zh">It's Showtime</title>
+    <desc>'It's Showtime' is a hit variety program that thrives on spontaneity and animated conversations.</desc>
+    <date>2026-12-23</date>
+  </programme>
+</tv>
