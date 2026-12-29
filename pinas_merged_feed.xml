@@ -1,2 +1,311 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv />
+<tv><channel id="410426">
+    <display-name lang="Hong Kong">GMA Pinoy TV</display-name>
+    <icon src="https://epg.pw/media/images/epg/2025/01/29/20250129230704777558_16" />
+  </channel>
+  <programme channel="410426" start="20261229010000 -0400" stop="20261229013000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229013000 -0400" stop="20261229022000 -0400">
+    <title lang="zh">Tiktoclock: Happy Hour Na</title>
+    <desc>A game-variety show showcasing talents of Filipinos in singing, dancing and many more.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229022000 -0400" stop="20261229025000 -0400">
+    <title lang="zh">I Can See You: Alternate</title>
+    <desc>The story follows Nate, a wealthy and docile man, who discovers his rough-around-the-edges twin brother Michael. Because of their identical appearance, a tangled situation unfolds involving Sheila unknowingly crossing paths and growing close to Michael.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229025000 -0400" stop="20261229032000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229032000 -0400" stop="20261229040000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229040000 -0400" stop="20261229044000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229044000 -0400" stop="20261229051500 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229051500 -0400" stop="20261229054500 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229054500 -0400" stop="20261229061500 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229061500 -0400" stop="20261229075000 -0400">
+    <title lang="zh">24 Oras</title>
+    <desc>Gives an up-to-the minute news here and around the world.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229075000 -0400" stop="20261229083000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229083000 -0400" stop="20261229091000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229091000 -0400" stop="20261229094000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229094000 -0400" stop="20261229102000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229102000 -0400" stop="20261229110000 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229110000 -0400" stop="20261229113500 -0400">
+    <title lang="zh">I Can See You: Alternate</title>
+    <desc>The story follows Nate, a wealthy and docile man, who discovers his rough-around-the-edges twin brother Michael. Because of their identical appearance, a tangled situation unfolds involving Sheila unknowingly crossing paths and growing close to Michael.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229113500 -0400" stop="20261229121000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229121000 -0400" stop="20261229125000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229125000 -0400" stop="20261229133000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229133000 -0400" stop="20261229153000 -0400">
+    <title lang="zh">GMA Pinoy Blockbuster: '#Ewankosau Saranghaeyo'</title>
+    <desc>A young man struggles with the unwanted attention of his school's crazy, K-pop-obsessed bully.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229153000 -0400" stop="20261229160000 -0400">
+    <title lang="zh">Usap</title>
+    <desc>Is a non-traditional 30-minute news and information show anchored on verification journalism. It will track, test and resolve trending claims, whispers and viral posts. It will investigate what's true, false or unclear and updates as facts develop.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229160000 -0400" stop="20261229164500 -0400">
+    <title lang="zh">Saksi</title>
+    <desc>Brings up-to-the-minute news, relentlessly delivering breaking stories and covering live reports.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229164500 -0400" stop="20261229171500 -0400">
+    <title lang="zh">The 700 Club Asia</title>
+    <desc>The 700 Club Asia is the flagship program of CBN Asia, designed to bring stories of transformation, hope, and God's love to Filipinos worldwide.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229171500 -0400" stop="20261229181000 -0400">
+    <title lang="zh">Pepito Manaloto, Tuloy Ang Kuwento</title>
+    <desc>The continuing comedic chronicle of the life of Pepito Manaloto, a lucky multimillion lotto winner, his family, and the merry mix of neighbors and colleagues.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229181000 -0400" stop="20261229190000 -0400">
+    <title lang="zh">Bblgang</title>
+    <desc>A refreshing, exciting and funny show with an assortment of gags, spoofs, and comic performances.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229190000 -0400" stop="20261229193000 -0400">
+    <title lang="zh">I Can See You: Alternate</title>
+    <desc>The story follows Nate, a wealthy and docile man, who discovers his rough-around-the-edges twin brother Michael. Because of their identical appearance, a tangled situation unfolds involving Sheila unknowingly crossing paths and growing close to Michael.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229193000 -0400" stop="20261229200000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229200000 -0400" stop="20261229203000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229203000 -0400" stop="20261229230000 -0400">
+    <title lang="zh">Unang Hirit</title>
+    <desc>A news magazine show that offers humor and information from  hard news to special interests segments on travel, health, housekeeping and entertainment.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261229230000 -0400" stop="20261230000000 -0400">
+    <title lang="zh">GMA Pinoy Blockbuster: 'Tanging Ikaw'</title>
+    <desc>A driver hits a feisty strong headed woman's bike, and fate draws them closer when the man was fired and later searches for a place to stay while he pursues his dream of being a writer.</desc>
+    <date>2026-12-29</date>
+  </programme>
+  <programme channel="410426" start="20261230010000 -0400" stop="20261230013000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230013000 -0400" stop="20261230022000 -0400">
+    <title lang="zh">Tiktoclock: Happy Hour Na</title>
+    <desc>A game-variety show showcasing talents of Filipinos in singing, dancing and many more.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230022000 -0400" stop="20261230025000 -0400">
+    <title lang="zh">I Can See You: Alternate</title>
+    <desc>The story follows Nate, a wealthy and docile man, who discovers his rough-around-the-edges twin brother Michael. Because of their identical appearance, a tangled situation unfolds involving Sheila unknowingly crossing paths and growing close to Michael.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230025000 -0400" stop="20261230032000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230032000 -0400" stop="20261230040000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230040000 -0400" stop="20261230044000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230044000 -0400" stop="20261230051500 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230051500 -0400" stop="20261230054500 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230054500 -0400" stop="20261230061500 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230061500 -0400" stop="20261230075000 -0400">
+    <title lang="zh">24 Oras</title>
+    <desc>Gives an up-to-the minute news here and around the world.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230075000 -0400" stop="20261230083000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230083000 -0400" stop="20261230091000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230091000 -0400" stop="20261230094000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230094000 -0400" stop="20261230102000 -0400">
+    <title lang="zh">Family Feud</title>
+    <desc>It features two families who compete to name the most popular answers to survey questions in order to win cash and prizes</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230102000 -0400" stop="20261230110000 -0400">
+    <title lang="zh">Fast Talk With Boy Abunda</title>
+    <desc>The latest multi-platform showbiz news and talk show on Kapuso network.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230110000 -0400" stop="20261230113500 -0400">
+    <title lang="zh">I Can See You</title>
+    <desc>A drama anthology of thrilling, compelling stories.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230113500 -0400" stop="20261230121000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230121000 -0400" stop="20261230125000 -0400">
+    <title lang="zh">The Master Cutter</title>
+    <desc>Follows a former scout ranger-turned-tailor who discovers his biological daughter is tied to a criminal syndicate.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230125000 -0400" stop="20261230133000 -0400">
+    <title lang="zh">Task Force Firewall</title>
+    <desc>It centers on a specialized team against cybercrime.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230133000 -0400" stop="20261230153000 -0400">
+    <title lang="zh">GMA Pinoy Blockbuster: 'Tanging Ikaw'</title>
+    <desc>A driver hits a feisty strong headed woman's bike, and fate draws them closer when the man was fired and later searches for a place to stay while he pursues his dream of being a writer.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230153000 -0400" stop="20261230160000 -0400">
+    <title lang="zh">Usap</title>
+    <desc>Is a non-traditional 30-minute news and information show anchored on verification journalism. It will track, test and resolve trending claims, whispers and viral posts. It will investigate what's true, false or unclear and updates as facts develop.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230160000 -0400" stop="20261230164500 -0400">
+    <title lang="zh">Saksi</title>
+    <desc>Brings up-to-the-minute news, relentlessly delivering breaking stories and covering live reports.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230164500 -0400" stop="20261230171500 -0400">
+    <title lang="zh">The 700 Club Asia</title>
+    <desc>The 700 Club Asia is the flagship program of CBN Asia, designed to bring stories of transformation, hope, and God's love to Filipinos worldwide.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230171500 -0400" stop="20261230174500 -0400">
+    <title lang="zh">I</title>
+    <desc>A documentary on the different issues in society hosted by a set of trusted broadcast journalists in the country</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230174500 -0400" stop="20261230183000 -0400">
+    <title lang="zh">Tadhana</title>
+    <desc>An Overseas Filipino Workers themed weekly anthology that will dramatize the colorful, romantic, heroic, and inspiring stories of OFWs.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230183000 -0400" stop="20261230190000 -0400">
+    <title lang="zh">Regal Studio Presents</title>
+    <desc>A collection of weekly specials which feature timely, feel-good stories.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230190000 -0400" stop="20261230193000 -0400">
+    <title lang="zh">I Can See You</title>
+    <desc>A drama anthology of thrilling, compelling stories.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230193000 -0400" stop="20261230200000 -0400">
+    <title lang="zh">Delivery Boi</title>
+    <desc>After a heroic act goes viral, delivery rider “Boi” (Will Ashley) earns a job at a delivery service provider, where he gradually earns confidence thru co-worker Sheryl (Mika Salamanca). Through his kindness and leadership, he unites the riders, encouraging them to fight for their rights and dignity.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230200000 -0400" stop="20261230203000 -0400">
+    <title lang="zh">Born To Shine</title>
+    <desc>The series revolves around music and chasing dreams.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230203000 -0400" stop="20261230230000 -0400">
+    <title lang="zh">Unang Hirit</title>
+    <desc>A news magazine show that offers humor and information from  hard news to special interests segments on travel, health, housekeeping and entertainment.</desc>
+    <date>2026-12-30</date>
+  </programme>
+  <programme channel="410426" start="20261230230000 -0400" stop="20261231000000 -0400">
+    <title lang="zh">GMA Pinoy Blockbuster: 'The Exorsis'</title>
+    <desc>The film follows Gina, who must find an exorcist after her younger sister gets possessed by a dead woman's spirit.</desc>
+    <date>2026-12-30</date>
+  </programme>
+</tv>
